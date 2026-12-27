@@ -15750,6 +15750,48 @@
         ]
     },
     {
+        "series_name": "バキ外伝-烈海王は転生しても一向にかまわんッッ-",
+        "series_url": "https://hissatuwaza.kill.jp/setume/bakigaidenretu.htm",
+        "moves": [
+            {
+                "move_name": "戦鬼暴風突(オーガ・タックル)",
+                "url": "https://hissatuwaza.kill.jp/setume/bakigaidenretu.htm#bakigaidenretu3",
+                "user": "オーガ",
+                "description": "第25話初登場。\n全身から角を生やした形態となって四つん這いとなってパワーを溜め、\nそこから一気に突進をしかける。\n辺りを吹き飛ばすほどの威力があるという。\n前方へのパワーは凄いが、突進中での横からの攻撃に弱い。"
+            },
+            {
+                "move_name": "永久連打",
+                "url": "https://hissatuwaza.kill.jp/setume/bakigaidenretu.htm#bakigaidenretu4",
+                "user": "デュラハン",
+                "description": "第56話初登場。\nデュラハンである自身は体は魔力でのみ構成されている。\nこれによって疲れることなく、鎧を動かして疲労することなく\nパンチの連打を繰り出し続けている。"
+            },
+            {
+                "move_name": "灼熱魔砲(ヒート・ブラスト)",
+                "url": "https://hissatuwaza.kill.jp/setume/bakigaidenretu.htm#bakigaidenretu2",
+                "user": "天草四郎時貞",
+                "description": "第8話初登場。\n口から極太の熱線を繰り出す魔法。\n前方の壁とかを幾重にもくり抜いている。"
+            },
+            {
+                "move_name": "閉気截脈(へきせつみゃく)",
+                "url": "https://hissatuwaza.kill.jp/setume/bakigaidenretu.htm#bakigaidenretu5",
+                "user": "烈海王",
+                "description": "第84話初登場。\n相手の首をそっと手刀を当てることによって締める技。"
+            },
+            {
+                "move_name": "魔法炎撃(フレイム)",
+                "url": "https://hissatuwaza.kill.jp/setume/bakigaidenretu.htm#bakigaidenretu1",
+                "user": "天草四郎時貞",
+                "description": "第7話初登場。\n手から炎を出す魔法。異世界では魔物さえも\n灰燼と化す炎となっている。"
+            },
+            {
+                "move_name": "黄泉返し",
+                "url": "https://hissatuwaza.kill.jp/setume/bakigaidenretu.htm#bakigaidenretu6",
+                "user": "",
+                "description": "第127話初登場。\n口づけによって、\n肉体から離れた魂を肉体に戻すというもの。"
+            }
+        ]
+    },
+    {
         "series_name": "バキ外伝・疵面",
         "series_url": "https://hissatuwaza.kill.jp/setume/bakigaiden.htm",
         "moves": [

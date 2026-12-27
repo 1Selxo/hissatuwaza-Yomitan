@@ -21352,6 +21352,12 @@
                 "description": "第113話初登場。紋章悪祓術。\n砂を弾丸のように飛ばして攻撃をしている。"
             },
             {
+                "move_name": "大地籠城(ロックランド)",
+                "url": "https://hissatuwaza.kill.jp/setume/kiyosikun.htm#kiyosikun147",
+                "user": "忌多野國伽羅",
+                "description": "第118話初登場。\n地面のドームによって対象を覆う。"
+            },
+            {
                 "move_name": "大地頌 大地暴槍(アンダーグラウンド ロングスピア)",
                 "url": "https://hissatuwaza.kill.jp/setume/kiyosikun.htm#kiyosikun136",
                 "user": "忌多野國伽羅",
@@ -21482,6 +21488,12 @@
                 "url": "https://hissatuwaza.kill.jp/setume/kiyosikun.htm#kiyosikun133",
                 "user": "忌多野大地",
                 "description": "第111話初登場。土塊悪祓術。\n岩盤を直線上に飛ばして攻撃をしている。"
+            },
+            {
+                "move_name": "岩盤メテオ",
+                "url": "https://hissatuwaza.kill.jp/setume/kiyosikun.htm#kiyosikun146",
+                "user": "忌多野大地",
+                "description": "第117話初登場。土塊悪祓術。\n大量の岩を相手の頭上に落として攻撃をする。"
             },
             {
                 "move_name": "巨月拳(ヘカトンケイル)",
@@ -45994,6 +46006,12 @@
                 "description": "第113話初登場。紋章悪祓術。\n砂を弾丸のように飛ばして攻撃をしている。"
             },
             {
+                "move_name": "大地籠城(ロックランド)",
+                "url": "https://hissatuwaza.kill.jp/setume/kiyosikun.htm#kiyosikun147",
+                "user": "忌多野國伽羅",
+                "description": "第118話初登場。\n地面のドームによって対象を覆う。"
+            },
+            {
                 "move_name": "大地頌 大地暴槍(アンダーグラウンド ロングスピア)",
                 "url": "https://hissatuwaza.kill.jp/setume/kiyosikun.htm#kiyosikun136",
                 "user": "忌多野國伽羅",
@@ -46754,6 +46772,12 @@
                 "url": "https://hissatuwaza.kill.jp/setume/kiyosikun.htm#kiyosikun133",
                 "user": "忌多野大地",
                 "description": "第111話初登場。土塊悪祓術。\n岩盤を直線上に飛ばして攻撃をしている。"
+            },
+            {
+                "move_name": "岩盤メテオ",
+                "url": "https://hissatuwaza.kill.jp/setume/kiyosikun.htm#kiyosikun146",
+                "user": "忌多野大地",
+                "description": "第117話初登場。土塊悪祓術。\n大量の岩を相手の頭上に落として攻撃をする。"
             },
             {
                 "move_name": "崩月輪",

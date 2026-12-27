@@ -37516,6 +37516,12 @@
                 "description": "魔法少女そらな☆マギカの第１章で初使用。自身の剣をライフルに変形させる。"
             },
             {
+                "move_name": "実体生成(インスタンティエート)",
+                "url": "https://hissatuwaza.kill.jp/setume/magiaexedra.htm#magiaexedra34",
+                "user": "アキナ・アビオラ・アジューニカ",
+                "description": "そらな☆マギカに登場。自身の固有魔法「擬像遷移(シミュラークル・フェイズシフト)」でコンピュータ・シミュレーションを具現化させる。"
+            },
+            {
                 "move_name": "手榴弾投擲",
                 "url": "https://hissatuwaza.kill.jp/setume/magiaexedra.htm#magiaexedra17",
                 "user": "暁美ほむら",
@@ -37538,6 +37544,12 @@
                 "url": "https://hissatuwaza.kill.jp/setume/magiaexedra.htm#magiaexedra26",
                 "user": "凪星そらな",
                 "description": "魔法少女そらな☆マギカの第２章で使用。名前からして固有魔法で水のビームを撃つものだろうが、魔女には効かなかった。"
+            },
+            {
+                "move_name": "氷の揺りかご",
+                "url": "https://hissatuwaza.kill.jp/setume/magiaexedra.htm#magiaexedra33",
+                "user": "巴マミ",
+                "description": "イベント「フェアリー・クリスマス」で登場。氷で出来た揺りかごを発生させ、味方を受け止める。"
             },
             {
                 "move_name": "神理の天閃(スパルク・ディヴィナ・ヴェリタス)",
@@ -50114,6 +50126,12 @@
                 "url": "https://hissatuwaza.kill.jp/setume/madannoko.htm#madannoko55",
                 "user": "アマドロ・リボンキャンディ",
                 "description": "第91話初登場。\nガトリングガンから魔法の光線を発射して攻撃をしている。"
+            },
+            {
+                "move_name": "魔力譲渡(スパークル)",
+                "url": "https://hissatuwaza.kill.jp/setume/madannoko.htm#madannoko58",
+                "user": "アマドロ・リボンキャンディ",
+                "description": "第107話初登場。\n周囲の魔力を放出させて、他者へと銃を\n展開させている。"
             },
             {
                 "move_name": "魔法装填・光線(マスカット・ダイヤ)",

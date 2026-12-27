@@ -4382,6 +4382,18 @@
                 "url": "https://hissatuwaza.kill.jp/setume/underdoctor.htm#underdoctor3",
                 "user": "ハイジ",
                 "description": "第13話初登場。「不健康(オーバーロード)」で相手の周囲を超スピードで動きながら指先で突きまくって攻撃をする。"
+            },
+            {
+                "move_name": "隠死剣 千薙(かくしけん せんなぎ)",
+                "url": "https://hissatuwaza.kill.jp/setume/underdoctor.htm#underdoctor4",
+                "user": "忍森知和子",
+                "description": "第43話初登場。忍森家想伝「人体暗器」。\n蹴りを極限までに鋭利にさせている。"
+            },
+            {
+                "move_name": "黒斬舞(くろきりまい)",
+                "url": "https://hissatuwaza.kill.jp/setume/underdoctor.htm#underdoctor5",
+                "user": "炎(ほむら)",
+                "description": "第44話初登場。\n黒鉄扇という武器を刃のついた扇を\n4つ同時に操り攻撃をする。"
             }
         ]
     },
@@ -8498,6 +8510,30 @@
                 "url": "https://hissatuwaza.kill.jp/setume/chu2tensi.htm#chu2tensi1",
                 "user": "沼尻翼",
                 "description": "悪魔に対して刀で使用した技。主人公には技名がダサいと思われている。"
+            }
+        ]
+    },
+    {
+        "series_name": "あの島の海音荘",
+        "series_url": "https://hissatuwaza.kill.jp/setume/anoshima.htm",
+        "moves": [
+            {
+                "move_name": "乳隠れ",
+                "url": "https://hissatuwaza.kill.jp/setume/anoshima.htm#anoshima3",
+                "user": "新堂桜",
+                "description": "第40話初登場。くノ一の術。\n服をたくし上げてブラジャーを見せて誘惑している。"
+            },
+            {
+                "move_name": "柳心(りゅうしん)",
+                "url": "https://hissatuwaza.kill.jp/setume/anoshima.htm#anoshima1",
+                "user": "夕凪",
+                "description": "第40話初登場。くノ一の術。\n相手との会話で押しては引いて、押されれば寄り添うというもの。\nただの雑談なのではというツッコミもある。"
+            },
+            {
+                "move_name": "裏琥珀",
+                "url": "https://hissatuwaza.kill.jp/setume/anoshima.htm#anoshima2",
+                "user": "新堂菫",
+                "description": "第40話初登場。くノ一の術。\n脚を崩してパンチラをさせて相手を釘付けにしている。"
             }
         ]
     },
@@ -21590,6 +21626,12 @@
                 "url": "https://hissatuwaza.kill.jp/setume/animalsignal.htm#animalsignal1",
                 "user": "ツバサ",
                 "description": "第5話初登場。\nなんか可愛い動物のことを考えることによって\n痛みを散らしている。"
+            },
+            {
+                "move_name": "必殺Wω(ヒップさつダブルオメガ)",
+                "url": "https://hissatuwaza.kill.jp/setume/animalsignal.htm#animalsignal2",
+                "user": "スミレ",
+                "description": "第30話初登場。\nウォンバットの特性を持つ自身が山ごもりの特訓の末に編み出した必殺技。\n左右のおしりによる2連撃を繰り出すというもの。\nその威力は隕石を消滅させてしまうほどである。"
             }
         ]
     },

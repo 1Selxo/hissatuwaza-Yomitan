@@ -16786,10 +16786,22 @@
         "series_url": "https://hissatuwaza.kill.jp/setume/sennsensenki.htm",
         "moves": [
             {
+                "move_name": "水滸幻想",
+                "url": "https://hissatuwaza.kill.jp/setume/sennsensenki.htm#sennsensenki6",
+                "user": "翠羊(スイヨウ)",
+                "description": "名称は第21話初登場。\n液体を自在に操り、性質を自由に変えることが出来る外丹。\nただの水も鋼のように硬く出来る。"
+            },
+            {
                 "move_name": "胡蝶神隠郷(こちょういんおんきょう)",
                 "url": "https://hissatuwaza.kill.jp/setume/sennsensenki.htm#sennsensenki3",
                 "user": "",
                 "description": ""
+            },
+            {
+                "move_name": "胡蝶神隠郷(こちょうしんおんきょう)",
+                "url": "https://hissatuwaza.kill.jp/setume/sennsensenki.htm#sennsensenki3",
+                "user": "莫浪狼(バクローロー)",
+                "description": "名称は第10話初登場。\n身体を魂(こん)へと変化させることが出来る外丹。\n記憶を現実として具現化させることが出来る。"
             },
             {
                 "move_name": "英雄王哥哥(ロードガガ)",
@@ -16874,6 +16886,18 @@
                 "url": "https://hissatuwaza.kill.jp/setume/1000aigisu.htm#1000aigisu3",
                 "user": "聖戦士マリーベル",
                 "description": "イベント限定ユニットの一体、マリーベルが保有する専用スキル。\n一定時間の間、攻撃力と防御力を2倍にすることができる。初動までの時間は15−(SL÷2)秒（端数切り上げ）、再使用時間は30−SL(スキルレベル)秒。\nマリーベル自身が大器晩成型のユニットであるため低レベル時はスキル発動時でも2ランク下のレアリティと同程度の防御力という微妙な性能だが、クラスチェンジ後のフル強化時や覚醒後ともなればスキル発動中はアーマー系最上位の防御力を誇る光の盾ジェリウスを上回る防御力と攻撃系アーマー最強の撲殺天使ディーナ級の攻撃力を併せ持つ化け物と化す。\n(クウガもどきさんより)"
+            }
+        ]
+    },
+    {
+        "series_name": "千本刀",
+        "series_url": "https://hissatuwaza.kill.jp/setume/senbonkatana.htm",
+        "moves": [
+            {
+                "move_name": "天中落とし",
+                "url": "https://hissatuwaza.kill.jp/setume/senbonkatana.htm#senbonkatana1",
+                "user": "千本刀",
+                "description": "対象を上から一刀両断にする一刀流の技。\n遥か後方の湖さえも真っ二つにいしている。\n技名は「天中墜とし」とも表記されている。"
             }
         ]
     },
@@ -27934,6 +27958,12 @@
                 "description": "巨乳となったじーさんが胸から母乳を発射する必殺技。\n孫にはコロコロ誌上、最低な必殺技と評されている。\n浴びせられた赤ちゃんは何故かヒゲが生えてしまっている。"
             },
             {
+                "move_name": "ファイヤードラゴニックダイナマイトファイヤー",
+                "url": "https://hissatuwaza.kill.jp/setume/djijii.htm#djijii186",
+                "user": "じーさん",
+                "description": "口から炎を吐く技。技名に「ファイヤー」が入っているためツッコまれた。(Sha-rakuさんより)"
+            },
+            {
                 "move_name": "フューチャーじじいクラッシュ",
                 "url": "https://hissatuwaza.kill.jp/setume/djijii.htm#djijii171",
                 "user": "じーさん",
@@ -28264,6 +28294,12 @@
                 "description": "謎のポージングを取ることによって敵を吹き飛ばす必殺技。"
             },
             {
+                "move_name": "火炎爆熱波（もりそばたべたい）",
+                "url": "https://hissatuwaza.kill.jp/setume/djijii.htm#djijii187",
+                "user": "じーさん",
+                "description": "必殺技対決にて使用した手から放つエネルギー砲。技の読み方についてはツッコまれている。(Sha-rakuさんより)"
+            },
+            {
                 "move_name": "熱闘オナラバズーカー",
                 "url": "https://hissatuwaza.kill.jp/setume/djijii.htm#djijii184",
                 "user": "じーさん",
@@ -28310,6 +28346,12 @@
                 "url": "https://hissatuwaza.kill.jp/setume/djijii.htm#djijii106",
                 "user": "校長",
                 "description": "自身が窓のような姿となって敵を吹き飛ばす必殺技。"
+            },
+            {
+                "move_name": "竜神旋風弾（おしっこもれたよ）",
+                "url": "https://hissatuwaza.kill.jp/setume/djijii.htm#djijii188",
+                "user": "校長",
+                "description": "必殺技対決にて使用した手から放つエネルギー砲。技の読み方についてはツッコまれている。(Sha-rakuさんより)"
             },
             {
                 "move_name": "糞",

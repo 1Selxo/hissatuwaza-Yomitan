@@ -9706,6 +9706,12 @@
                 "description": "第121話初登場。自身と自身に触れてるものに対して不具合をおこすことが出来る妖術。位置情報や身長、体重など肉体の情報に対しても有効となっている。"
             },
             {
+                "move_name": "栖(スミカ)",
+                "url": "https://hissatuwaza.kill.jp/setume/kagurabachi.htm#kagurabachi29",
+                "user": "柴登吾",
+                "description": "第121話初登場。自身と自身に触れてるものに対して不具合をおこすことが出来る妖術。位置情報や身長、体重など肉体の情報に対しても有効となっている。"
+            },
+            {
                 "move_name": "涅(くろ)",
                 "url": "https://hissatuwaza.kill.jp/setume/kagurabachi.htm#kagurabachi1",
                 "user": "六平千鉱",
@@ -9734,6 +9740,18 @@
                 "url": "https://hissatuwaza.kill.jp/setume/kagurabachi.htm#kagurabachi15",
                 "user": "六平千鉱",
                 "description": "第41話初登場。炎骨の能力を吸収したもの。\n炎を付与した斬撃を繰り出すことが出来る。"
+            },
+            {
+                "move_name": "百合 0式(ぜろしき)",
+                "url": "https://hissatuwaza.kill.jp/setume/kagurabachi.htm#kagurabachi31",
+                "user": "蘇我義勇",
+                "description": "第141話初登場。妖刀「枯夜(こよい)」による超範囲攻撃。\nうまく扱えなければ暴走する危険性がある。"
+            },
+            {
+                "move_name": "百合 金(ミモザ)",
+                "url": "https://hissatuwaza.kill.jp/setume/kagurabachi.htm#kagurabachi30",
+                "user": "蘇我義勇",
+                "description": "第140話初登場。妖刀「枯夜(こよい)」による力を抑えて繰り出すもの。\n花粉のようなものを展開させ、\n自身の膂力をアップさせることが出来る。"
             },
             {
                 "move_name": "破暮(はぐれ)",
@@ -34450,6 +34468,12 @@
                 "description": "第10話初登場。オルカフレームで繰り出す必殺技。\n空中を泳ぐようにして急降下しながら脚部にまとわせたエネルギーによる\nライダーキックを繰り出している。"
             },
             {
+                "move_name": "キリンセパレード",
+                "url": "https://hissatuwaza.kill.jp/setume/maisu.htm#maisu7",
+                "user": "仮面ライダーマイス",
+                "description": "第12話初登場。キリンフレームで使用する必殺技。\nケンタウロスのような4足歩行となった状態で稲妻をまとって\n繰り出すライダーキック。"
+            },
+            {
                 "move_name": "セパレード",
                 "url": "https://hissatuwaza.kill.jp/setume/maisu.htm#maisu2",
                 "user": "仮面ライダーマイス",
@@ -34460,6 +34484,12 @@
                 "url": "https://hissatuwaza.kill.jp/setume/maisu.htm#maisu2",
                 "user": "仮面ライダーマイス",
                 "description": "第2話初登場。タートルフレームにて使用する必殺技。\nフレームマイスという亀の甲羅のような器具を相手に飛ばして\n巨大な檻として閉じ込める。動けなくなった相手にライダーキックをぶちかます。"
+            },
+            {
+                "move_name": "ビヨンドライジングスラッシュ",
+                "url": "https://hissatuwaza.kill.jp/setume/maisu.htm#maisu8",
+                "user": "仮面ライダーマイス",
+                "description": "第13話初登場。\nxライズスラッシャーの円盤部分を回転させることによって\nエネルギーを充電させ、エネルギーの2枚刃によって\n敵を切り裂く必殺技。"
             },
             {
                 "move_name": "マウスセパレード",
@@ -55882,6 +55912,12 @@
                 "description": "第7話初登場。絶槍角を角醒憑依状態で繰り出す必殺技。\n追尾性のある大量の槍のエネルギーを飛ばして攻撃をしている。"
             },
             {
+                "move_name": "壁討(かべうち)",
+                "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn14",
+                "user": "壁角",
+                "description": "第11話初登場。\n両腕を組んで壁を作り出して、その部分から\n壁状のエネルギーを無数に飛ばして攻撃をする。"
+            },
+            {
                 "move_name": "壱番武炉(いちばんぶろ)",
                 "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn9",
                 "user": "イバル",
@@ -55900,6 +55936,12 @@
                 "description": "第8話初登場。砕角を角醒憑依状態で繰り出す必殺技。\n巨大な槌のエネルギーを振り下ろして攻撃をする。"
             },
             {
+                "move_name": "抱腹熱祷(ほうふくねっとう)",
+                "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn18",
+                "user": "イバル",
+                "description": "第19話初登場。熱角を覚醒憑依させて使用。\nドラム缶風呂を沸かす際に火を起こすために使用している。"
+            },
+            {
                 "move_name": "斬斬舞(ぎりぎりまい)",
                 "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn4",
                 "user": "波斬のギリコ",
@@ -55910,6 +55952,12 @@
                 "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn5",
                 "user": "アル",
                 "description": "第5話初登場。角醒憑依の杖の状態で繰り出したもの。\n冷気によって毒を凍結させて結晶状にしている。"
+            },
+            {
+                "move_name": "波打斬(ナミウチギリ)",
+                "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn21",
+                "user": "ギリコ",
+                "description": "第19話初登場。\n波に乗るようにして剣を横に払いながら\n突進をする必殺技。"
             },
             {
                 "move_name": "瀧勇(たきゆ)",
@@ -55930,10 +55978,46 @@
                 "description": "第15話初登場。\n巨大な火炎球を鎖でぶん回しながら、\n放り投げる必殺技。"
             },
             {
+                "move_name": "質実剛拳",
+                "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn15",
+                "user": "エイル",
+                "description": "第10話初登場。剛角をボクシングのグローブのように角醒憑依させた際の必角技。\nパンチと共に拳のエネルギーを飛ばして攻撃をする。"
+            },
+            {
+                "move_name": "赦漸波(シャザナミ)",
+                "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn22",
+                "user": "ギリコ",
+                "description": "第19話初登場。\nすれ違いざまに剣の柄の部分で相手を突くというもの。\n温情の剣に目覚めたギリコが編み出した。"
+            },
+            {
                 "move_name": "追瀧(おいだき)",
                 "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn7",
                 "user": "イバル",
                 "description": "第7話初登場。絶槍角を角醒憑依状態で繰り出す必殺技。\n相手への追撃の斬撃を繰り出している。"
+            },
+            {
+                "move_name": "退斬明導(たいざんめいどう)",
+                "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn16",
+                "user": "バーサー",
+                "description": "第12話初登場。\n剣を引いて突くように構え、超高速ですれ違いざまに\n刺突を繰り出す必殺技。"
+            },
+            {
+                "move_name": "電気武炉(デンキブロ)",
+                "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn17",
+                "user": "イバル",
+                "description": "絶槍角を角醒憑依状態で繰り出す必殺技。\n刀を振るって赤いエネルギーを飛ばして攻撃をしている。\nかなりの遠距離まで届き、巨大な角獣の動きを一定時間封じてもいる。"
+            },
+            {
+                "move_name": "飛雨千刃(ひうせんじん)",
+                "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn19",
+                "user": "バーサー",
+                "description": "第19話初登場。\n空中から大量の刃のエネルギーを雨のように\n降らせて攻撃をおこなう。"
+            },
+            {
+                "move_name": "飛雨惨烈(ひじんさんれつ)",
+                "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn20",
+                "user": "バーサー",
+                "description": "第19話初登場。\n刃の扇を振るうことによって、\n鋭い風を巻き起こして攻撃をする。"
             }
         ]
     },

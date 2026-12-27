@@ -29452,6 +29452,12 @@
         "series_url": "https://hissatuwaza.kill.jp/setume/sherot.htm",
         "moves": [
             {
+                "move_name": "シュリケンジン・トライドロロンフィニッシュ",
+                "url": "https://hissatuwaza.kill.jp/setume/sherot.htm#superhero3go2",
+                "user": "シュリケンジントライドロン",
+                "description": "ドラゴソードにエネルギーをチャージすると同時に胴体に仮面ライダードライブのタイプスピードタイヤと同型のタイヤを出し、対象に向かって突進し、斬撃とタイヤで攻撃する。ライダーロボを倒した。\n(オーパーツさんより)"
+            },
+            {
                 "move_name": "ライダーキック",
                 "url": "https://hissatuwaza.kill.jp/setume/sherot.htm#sherot1",
                 "user": "仮面ライダー3号",
@@ -29468,6 +29474,12 @@
                 "url": "https://hissatuwaza.kill.jp/setume/sherot.htm#sherot2",
                 "user": "仮面ライダー3号",
                 "description": "敵に飛び掛かっていき、緑色のエネルギーを集中させた右腕の拳で強力なパンチを放って攻撃する。(ABCさんより)"
+            },
+            {
+                "move_name": "究極の歴史改変ビーム",
+                "url": "https://hissatuwaza.kill.jp/setume/sherot.htm#superhero3go1",
+                "user": "ライダーロボ",
+                "description": "仮面ライダーの歴史そのものを消し去ることができる強力なビーム。(オーパーツさんより)"
             }
         ]
     },
