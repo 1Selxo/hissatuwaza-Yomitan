@@ -144,6 +144,30 @@
         ]
     },
     {
+        "series_name": "BARTLET FAIRY BASSLET",
+        "series_url": "https://hissatuwaza.kill.jp/setume/bartletfairybasslet.htm",
+        "moves": [
+            {
+                "move_name": "水精霊(アクア)",
+                "url": "https://hissatuwaza.kill.jp/setume/bartletfairybasslet.htm#bartletfairybasslet2",
+                "user": "テオ",
+                "description": "水を繰り出すという精霊術(アルス)の1つ。"
+            },
+            {
+                "move_name": "炎撃(フレアド)",
+                "url": "https://hissatuwaza.kill.jp/setume/bartletfairybasslet.htm#bartletfairybasslet1",
+                "user": "ラナ",
+                "description": "精霊術(アルス)の1つ。\nその名の通り、炎を繰り出す。"
+            },
+            {
+                "move_name": "雷轟(ラウドトールス)",
+                "url": "https://hissatuwaza.kill.jp/setume/bartletfairybasslet.htm#bartletfairybasslet3",
+                "user": "ベルフレム",
+                "description": "風と土を組み合わせた精霊術(アルス)。\nその名の通り雷を繰り出すことが出来る。"
+            }
+        ]
+    },
+    {
         "series_name": "BIOSHOCK",
         "series_url": "https://hissatuwaza.kill.jp/setume/BIOSHOCK.htm",
         "moves": [

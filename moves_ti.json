@@ -4510,6 +4510,12 @@
         "series_url": "https://hissatuwaza.kill.jp/setume/chitohai.htm",
         "moves": [
             {
+                "move_name": "01(ゼロワン)",
+                "url": "https://hissatuwaza.kill.jp/setume/chitohai.htm#chitohai29",
+                "user": "志月由弦",
+                "description": "第170話初登場。\n電算機器をオーバースペックで稼働させることが出来るD・ナイト。\n飛行機なども可能。"
+            },
+            {
                 "move_name": "Reベイキング",
                 "url": "https://hissatuwaza.kill.jp/setume/chitohai.htm#chitohai14",
                 "user": "ユーベン・ペンバートン",
@@ -4534,6 +4540,12 @@
                 "description": "第111話初登場。ヴァンパイアの能力を駆使したDナイト。\n8本の手から同時にエネルギーを放出して攻撃をする。"
             },
             {
+                "move_name": "再演(リラン)",
+                "url": "https://hissatuwaza.kill.jp/setume/chitohai.htm#chitohai32",
+                "user": "小鹿ミリ",
+                "description": "第180話初登場。\n他者が使用したDナイトをもう一度発動可能\n状態にさせるというもの。"
+            },
+            {
                 "move_name": "分身加速(ドリフト)",
                 "url": "https://hissatuwaza.kill.jp/setume/chitohai.htm#chitohai25",
                 "user": "七原健",
@@ -4556,6 +4568,12 @@
                 "url": "https://hissatuwaza.kill.jp/setume/chitohai.htm#chitohai13",
                 "user": "日ノ元景成",
                 "description": "第110話初登場。\n扇を操作して、巨大な顎牙を形成して\n対象に噛みかかるDナイト。"
+            },
+            {
+                "move_name": "夜天光",
+                "url": "https://hissatuwaza.kill.jp/setume/chitohai.htm#chitohai30",
+                "user": "二角仁",
+                "description": "超高質量の物質を飛ばして攻撃をするDナイト。\n相手を吸い込みつつダメージを与える。"
             },
             {
                 "move_name": "天から地へ(バベル)",
@@ -4628,6 +4646,12 @@
                 "url": "https://hissatuwaza.kill.jp/setume/chitohai.htm#chitohai2",
                 "user": "七原健",
                 "description": "自身のヴァンパイアとしての能力。\n対象を直線上に加速させることが出来るもので、\n自身はもちろんのこと触れてるものも加速させることが可能。"
+            },
+            {
+                "move_name": "真・加速",
+                "url": "https://hissatuwaza.kill.jp/setume/chitohai.htm#chitohai31",
+                "user": "七原健",
+                "description": "第177話初登場。\n自身を真祖級まで加速強化させている。\n制限時間があるので注意が必要。"
             },
             {
                 "move_name": "虎拳(バグナウ)",

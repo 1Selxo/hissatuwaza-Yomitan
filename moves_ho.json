@@ -36724,6 +36724,12 @@
                 "description": "第33話初登場。\n大きく息を吸い込んでから、体を膨らませるようにして\nその反動で吹き飛ばすことができる。"
             },
             {
+                "move_name": "アサシンフォーメーション",
+                "url": "https://hissatuwaza.kill.jp/setume/danko.htm#danko51",
+                "user": "ブラックアーマーズ",
+                "description": "殺気を出さずにコート内を高速で飛び回ることによって\n相手チームに投げる位置を把握させない。"
+            },
+            {
                 "move_name": "ウォーターダイビングショット",
                 "url": "https://hissatuwaza.kill.jp/setume/danko.htm#danko15",
                 "user": "二階堂平子",
@@ -36748,10 +36754,28 @@
                 "description": "第21話初登場。\nショットの瞬間に弾丸の演出が見られる必殺技。"
             },
             {
+                "move_name": "サイクロンビースト",
+                "url": "https://hissatuwaza.kill.jp/setume/danko.htm#danko48",
+                "user": "宇佐美月(うさみるな)",
+                "description": "「サイクロンブレス」の状態から\n両手で同時にボールを投げる必殺技。"
+            },
+            {
+                "move_name": "サイクロンフォーメーション 極千手",
+                "url": "https://hissatuwaza.kill.jp/setume/danko.htm#danko53",
+                "user": "御堂蘭",
+                "description": "無数の「サイクロンブレス」の状態から\n繰り出されるショット。風圧だけで相手を吹き飛ばすことも可能。"
+            },
+            {
                 "move_name": "サイクロンブレス",
                 "url": "https://hissatuwaza.kill.jp/setume/danko.htm#danko31",
                 "user": "月(るな)",
                 "description": "第28話初登場。\n重りを外すことによって一人で竜巻のごとく動きをおこない\nその状態からボールを投げる必殺技。"
+            },
+            {
+                "move_name": "サンダートルネードショット",
+                "url": "https://hissatuwaza.kill.jp/setume/danko.htm#danko59",
+                "user": "御堂蘭",
+                "description": "黒き竜巻を巻き起こした凄まじい球を投げる必殺技。\n会場全体に風の影響を及ぼしている。"
             },
             {
                 "move_name": "ジャイアントスイングショット",
@@ -36760,16 +36784,34 @@
                 "description": "第25話初登場。\n4人で手を取り合って連結した状態でそのしなりを利用して、\nボールを投げる必殺技。"
             },
             {
+                "move_name": "ジャイアントハニーショット",
+                "url": "https://hissatuwaza.kill.jp/setume/danko.htm#danko54",
+                "user": "音花羽仁衣",
+                "description": "コート内に展開された無数のステルスドローンによって、\n自身を巨大化＆分身したような状態に相手チームに見せボールを投げる。\nハッタリなので、実際の球の威力は弱い。"
+            },
+            {
                 "move_name": "ジャイロタイフーン",
                 "url": "https://hissatuwaza.kill.jp/setume/danko.htm#danko45",
                 "user": "三笠はこ＆火浦颯美",
                 "description": "第89話初登場。\n「フラフープアシスト」から竜巻のように旋回してから\nボールを投げるショット。"
             },
             {
+                "move_name": "スイッチショット乱",
+                "url": "https://hissatuwaza.kill.jp/setume/danko.htm#danko57",
+                "user": "高山皐",
+                "description": "ドーピング状態から繰り出される本気の\n「スイッチショット」。"
+            },
+            {
                 "move_name": "スイッチショット千手斬",
                 "url": "https://hissatuwaza.kill.jp/setume/danko.htm#danko25",
                 "user": "高山",
                 "description": "第24話初登場。\n両手から繰り出される大量のボールを駆使した連続ショット。\n腕に残像が発生してシュートの出どころが分かりづらい。\nさらに斬撃の属性があるようである。"
+            },
+            {
+                "move_name": "スイッチショット塊",
+                "url": "https://hissatuwaza.kill.jp/setume/danko.htm#danko56",
+                "user": "高山皐",
+                "description": "相手のコートの大半を破壊するほどの\nパワーのショット。"
             },
             {
                 "move_name": "スイッチショット夢幻千手",
@@ -36800,6 +36842,12 @@
                 "url": "https://hissatuwaza.kill.jp/setume/danko.htm#danko1",
                 "user": "二階堂平子",
                 "description": "第8話初登場。\n相手の投げた球を片手で受け流すようにキャッチしながら、\nその勢いで飛び上がっていき、その勢いを利用した\n球を投げ返すという必殺技。"
+            },
+            {
+                "move_name": "デスクラスターショット",
+                "url": "https://hissatuwaza.kill.jp/setume/danko.htm#danko52",
+                "user": "御堂蘭",
+                "description": "作中のトゲトゲボールで使用された必殺技。\nボールが弾け飛んで相手にヒットさせる。"
             },
             {
                 "move_name": "デスロールショット",
@@ -36842,6 +36890,12 @@
                 "url": "https://hissatuwaza.kill.jp/setume/danko.htm#danko2",
                 "user": "スーザン・キャノン＆江袋もち子＆小仏珍子",
                 "description": "第10話初登場。\n「アックスショット」に対して繰り出したカウンターシュート。\n珍子がボールをキャッチするがボールの勢いで吹き飛ばされ、\n後方に待機している巨体のもち子がクッションとなるが、2人まとめて\n吹き飛ばされるが、それをスーザンが怪力を駆使して両手でキャッチして\nハンマー投げの要領で振り回し、最後は最初にキャッチした珍子が\nスカイショットの要領でボールを投げ返す。"
+            },
+            {
+                "move_name": "バックフリップキャッチ",
+                "url": "https://hissatuwaza.kill.jp/setume/danko.htm#danko58",
+                "user": "小仏珍子",
+                "description": "二階堂平子の「バックフリップショット」のキャッチバージョン。\nバク宙しながら相手のボールの勢いを殺してキャッチする。"
             },
             {
                 "move_name": "バックフリップショット",
@@ -36922,6 +36976,12 @@
                 "description": "第15話初登場。\n空中に飛び上がって体を縦に回転させながら\nエルボードロップを繰り出してボールを発射する。"
             },
             {
+                "move_name": "友情キャッチ",
+                "url": "https://hissatuwaza.kill.jp/setume/danko.htm#danko50",
+                "user": "三笠はこ＆火浦颯美",
+                "description": "はこが強制的に颯美を体の前に置くことで、\n相手のショットを強制的にキャッチさせるというもの。\nはこいわく合体奥義。"
+            },
+            {
                 "move_name": "墓石(ハカイ)ソニックショット",
                 "url": "https://hissatuwaza.kill.jp/setume/danko.htm#danko17",
                 "user": "一撃弾子",
@@ -36952,6 +37012,12 @@
                 "description": "第26話初登場。\n「土佐アタッカーズドッキングフォーメーション」によって\n空中で4人に合体してからボールを地上へ向けて投げるというもの。\nその威力は地面にクレーターを作るほどの威力がある。"
             },
             {
+                "move_name": "旋風のカーテシー",
+                "url": "https://hissatuwaza.kill.jp/setume/danko.htm#danko55",
+                "user": "緒方煌",
+                "description": "両手でボールに横スピンさせてから投げる・・・・・のだが、\nとても弱い球となっている。\n珍子に「旋風のカーテシー改」として逆にヒットさせられてしまう。"
+            },
+            {
                 "move_name": "泥鎧(ダイラタンシーアーマー)",
                 "url": "https://hissatuwaza.kill.jp/setume/danko.htm#danko41",
                 "user": "",
@@ -36962,6 +37028,12 @@
                 "url": "https://hissatuwaza.kill.jp/setume/danko.htm#danko47",
                 "user": "スーザン・キャノン",
                 "description": "「爆裂呼吸」によって体の内圧と心拍を極限まで高め、\n筋肉を肥大化させてから、砲丸投げの要領でボールを\n飛ばす必殺技。"
+            },
+            {
+                "move_name": "突風ショット",
+                "url": "https://hissatuwaza.kill.jp/setume/danko.htm#danko49",
+                "user": "三笠はこ＆火浦颯美",
+                "description": "はこがボールを持った颯美の足を振り回し、\nその勢いを利用してボールを投げる合体技。\n相手チームを二人同時に吹き飛ばしている。"
             },
             {
                 "move_name": "絶対泥壁(マッドウォール)",

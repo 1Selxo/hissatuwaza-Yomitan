@@ -55924,6 +55924,18 @@
                 "description": "第7話初登場。絶槍角を角醒憑依状態で繰り出す必殺技。\n刀を振り払って、離れた距離の巨岩さえも一刀両断にしている。"
             },
             {
+                "move_name": "壱番武炉・秘刀赫剣(いちばんぶろ・ひとうせっけん)",
+                "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn24",
+                "user": "イバル",
+                "description": "第21話初登場。\n刀を赤色化させて、斬撃を飛ばして攻撃をする。"
+            },
+            {
+                "move_name": "大堕失(ダイダロス)",
+                "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn28",
+                "user": "ゲンノウ",
+                "description": "第22話初登場。砕角を角醒憑依状態で繰り出す必殺技。\n槌に全エネルギーを集中させて、それを飛ばして攻撃をしている。"
+            },
+            {
                 "move_name": "大粉砕",
                 "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn11",
                 "user": "ゲンノウ",
@@ -55972,10 +55984,40 @@
                 "description": "第3話初登場。覚醒憑依状態の自身に炎角のパワーを宿した角獣覚醒器から右腕にパワーを宿しパンチを繰り出すことで炎角のエネルギーを飛ばして攻撃をする必角技。"
             },
             {
+                "move_name": "王炎火・大勇昇輝",
+                "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn25",
+                "user": "超角醒炎角・無限",
+                "description": "第20話初登場。\n雷、左右の腕の斬撃、左右の足の斬撃、\n両肩口からの光線、最後に口から光線を発射する\nコンビネーション。"
+            },
+            {
                 "move_name": "王炎火・大炎投",
                 "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn13",
                 "user": "機炎角",
                 "description": "第15話初登場。\n巨大な火炎球を鎖でぶん回しながら、\n放り投げる必殺技。"
+            },
+            {
+                "move_name": "王炎火響炎(オウエンカキョウメイ)",
+                "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn29",
+                "user": "シャウト＆炎角",
+                "description": "第22話初登場。\n炎をまとった二人が急降下しながら\n同時にパンチを繰り出す合体技。"
+            },
+            {
+                "move_name": "瑠璃遊呪怨(りりゅーじょん)",
+                "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn26",
+                "user": "リカコ",
+                "description": "第21話初登場。璃角を覚醒憑依させて繰り出す必角技。\n宝石の光と共に不思議な現象を巻き起こす。自身にも何が起こるかわからないという。\n作中では他の宇宙から人間を呼び寄せたりしている。"
+            },
+            {
+                "move_name": "神火(しんか)",
+                "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn27",
+                "user": "炎角",
+                "description": "人間状態で繰り出す攻撃。\n巨大な火炎球を飛ばして攻撃をしている。"
+            },
+            {
+                "move_name": "貫決閃(かんけつせん)",
+                "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn23",
+                "user": "イバル",
+                "description": "第20話初登場。\n剣を振り上げて、同時に間欠泉のように\n水柱が噴き上がる演出が見られる。"
             },
             {
                 "move_name": "質実剛拳",
@@ -55988,6 +56030,12 @@
                 "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn22",
                 "user": "ギリコ",
                 "description": "第19話初登場。\nすれ違いざまに剣の柄の部分で相手を突くというもの。\n温情の剣に目覚めたギリコが編み出した。"
+            },
+            {
+                "move_name": "超コスモエモーショナルバースト",
+                "url": "https://hissatuwaza.kill.jp/setume/omegahorn.htm#omegahorn30",
+                "user": "ギャバンインフィニティ＆ギャバンブシドー＆ギャバン・ルミナス",
+                "description": "第21話初登場。\n3人のギャバンが同時に銃から「エモーショナルバースト」による\n光線射撃をおこなう。"
             },
             {
                 "move_name": "追瀧(おいだき)",
